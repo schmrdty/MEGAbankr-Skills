@@ -1,6 +1,6 @@
 ---
-name: megaeth-farming
-description: Track, optimize, # and execute your MegaETH Terminal farming strategy for  the 8-week points season.
+name: megabankr-farming
+description: Track, optimize, and execute your MegaETH Terminal farming strategy for the 8-week points season.
 version: 1.0.0
 ---
 
@@ -14,7 +14,7 @@ MegaETH launched their Terminal with $40M USD (2.5% of $MEGA supply) distributed
 
 1. Go to: https://terminal.megaeth.com
 2. Sign in with Privy (use wallet, especially if you participated in ICO)
-3. Bridge funds if needed: http://rabbithole.megaeth.com/bridge
+3. Bridge funds if needed: https://rabbithole.megaeth.com/bridge
 4. Check "booster" section for eligible boosts
 5. Join a "clan" in the clan section
    - Recommended: BadBunnz (most pledges expected)
@@ -124,7 +124,7 @@ NFTs provide farming bonuses and clan benefits. Main collections:
 | App | URL |
 |-----|-----|
 | Terminal | https://terminal.megaeth.com |
-| Bridge | http://rabbithole.megaeth.com/bridge |
+| Bridge | https://rabbithole.megaeth.com/bridge |
 | Kumbaya | https://kumbaya.xyz |
 | Kumbaya LP | https://kumbaya.xyz/#/pool/0x6c8E5D463a2473b1A8bcd87e1cEA2724203A1D8f-4326 |
 | HitOne | https://app.hit.one/r/DM7Q52 |
@@ -142,4 +142,3 @@ NFTs provide farming bonuses and clan benefits. Main collections:
 - "what are today's megaeth tasks" - Get daily action list
 - "show megaeth nft floors" - Check current NFT floor prices
 - "update megaeth progress" - Log what you've done this week
-```
